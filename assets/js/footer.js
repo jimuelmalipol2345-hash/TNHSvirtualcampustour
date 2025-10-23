@@ -25,7 +25,7 @@ const getFooterHTML = () => `
         <h5>Talipan National High School</h5>
         <p>Sitio Fori Brgy. Talipan Pagbilao, Quezon</p>
         <p>&copy; 2025 JImuel Malipol, Jonil Robles. from SLSU Lucena ,All rights reserved.
-        EVALUATION COPY</p>
+        EVALUATION COPY.</p>
       </div>
     </div>
   </div>
