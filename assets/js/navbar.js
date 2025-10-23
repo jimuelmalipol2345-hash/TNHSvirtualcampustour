@@ -26,18 +26,12 @@ const getNavbarHTML = () => `
   <nav>
     <ul class="nav-links">
       <li><a href="/">Home</a></li>
-      <li class="dropdown">
-        <a href="/facilities">Facilities</a>
-        <ul class="dropdown-menu">
-          <li><a href="/facilities/classroom.html">Classroom</a></li>
-          <li><a href="/facilities/classroom.html#faculty">Faculty</a></li>
-          <li><a href="#">Cafeteria</a></li>
-          <li><a href="#">Covered Court</a></li>
-        </ul>
-      </li>
+        <li class="dropdown-menu">
+          <li><a href="/facilities/classroom.html">Virtual Tour</a></li>
+        </li>
       <li class="dropdown">
         <a href="/about-tnhs">About TNHS</a>
-        <ul class="dropdown-menu">
+        <ul class="dropdown-menu" >
           <li><a href="/about-tnhs/announcements.html">Announcements</a></li>
           <li><a href="/about-tnhs/faculty.html">Faculties</a></li>
           <li><a href="/about-tnhs/mission-vision.html">Mission and Vision</a></li>

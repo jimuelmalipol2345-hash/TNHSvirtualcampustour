@@ -112,8 +112,8 @@ p {
   line-height: 1.8;
   max-width: 800px;
   color: #444;
-  text-align: left;
-  /* Better readability on mobile */
+  text-align: center;     /* centers the text */
+  margin: 0 auto;         /* centers the block itself */
 }
 
 .core-values-list {

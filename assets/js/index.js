@@ -72,10 +72,10 @@ document.addEventListener("DOMContentLoaded", () => {
   // Testimonials data (change/extend this array)
   const testimonials = [
     {
-      name: "Maria Dela Cruz",
+      name: "John Dariel S. Yago",
       role: "Grade 12 Student",
       avatar:
-        "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1a9b7d9b3f6f8b9f",
+        "assets/images/Review/daiel.png",
       quote:
         "What I love most is how approachable and supportive the teachers are. They go beyond the classroom to make sure we truly understand and feel confident.",
     },
@@ -83,7 +83,7 @@ document.addEventListener("DOMContentLoaded", () => {
       name: "Miguel Santos",
       role: "Grade 11 Student",
       avatar:
-        "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1a9b7d9b3f6f8b9f",
+        "assets/images/Review/daiel.png",
       quote:
         "The school community is amazing — classmates, teachers, and staff treat each other with respect. It’s a place where you feel motivated to do your best.",
     },

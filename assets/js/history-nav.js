@@ -22,7 +22,7 @@ export function loadNavbar() {
         </ul>
       <li class="dropdown">
         <a href="/about-tnhs">About TNHS ▾</a>
-        <ul class="dropdown-menu">
+        <ul class="dropdown-menu" style="padding: 0px !important; margin: 0px !important;>
           <li><a href="/about-tnhs/announcements">Announcements</a></li>
           <li><a href="/about-tnhs/faculty">Faculties</a></li>
           <li><a href="/about-tnhs/mission-vision">Mission and Vision</a></li>
